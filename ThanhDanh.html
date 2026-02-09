@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Nguyễn Thành Danh</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to bottom right, #ffecd2, #fcb69f);
+            color: #333;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #d6336c;
+            font-size: 44px;
+            min-height: 60px;
+        }
+
+        .spring-text {
+            margin-top: 10px;
+            font-size: 20px;
+            color: #e8590c;
+            animation: fadeIn 2s ease;
+        }
+
+        h2 {
+            color: #e8590c;
+            margin-top: 40px;
+        }
+
+        .box {
+            background: rgba(255,255,255,0.85);
+            border-radius: 20px;
+            padding: 25px;
+            margin-top: 25px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            animation: slideUp 1.2s ease;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            padding: 8px;
+            font-size: 18px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ffd8a8;
+            font-size: 16px;
+        }
+
+        th {
+            background: #ff922b;
+            color: white;
+        }
+
+        td {
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        td:hover {
+            background: #ffe066;
+            transform: scale(1.05);
+        }
+
+        .feedback input, .feedback textarea {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        .feedback button {
+            padding: 10px 25px;
+            background: #ff922b;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .comment {
+            background: #fff3bf;
+            border-radius: 15px;
+            padding: 10px;
+            margin-top: 10px;
+            text-align: left;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        @keyframes slideUp {
+            from {transform: translateY(40px); opacity: 0;}
+            to {transform: translateY(0); opacity: 1;}
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <!-- HIỆU ỨNG CHỮ -->
+    <h1 id="typingText"></h1>
+    <div class="spring-text" id="springText"></div>
+
+    <div class="box">
+        <h2>💖 Sở Thích</h2>
+        <ul>
+            <li>🎧 Nghe nhạc</li>
+            <li>📖 Đọc sách</li>
+            <li>🎮 Chơi game</li>
+            <li>✈️ Du lịch</li>
+        </ul>
+    </div>
+
+    <div class="box">
+        <h2>📅 Thời Khóa Biểu (5 tiết)</h2>
+        <table>
+            <tr>
+                <th>Thứ</th>
+                <th>Tiết 1</th>
+                <th>Tiết 2</th>
+                <th>Tiết 3</th>
+                <th>Tiết 4</th>
+                <th>Tiết 5</th>
+            </tr>
+            <tr>
+                <td>Thứ 2 (Sáng)</td>
+                <td>Toán</td>
+                <td>Toán</td>
+                <td>Văn</td>
+                <td>Văn</td>
+                <td>Anh</td>
+            </tr>
+            <tr>
+                <td>Thứ 3 (Chiều)</td>
+                <td>Lý</td>
+                <td>Lý</td>
+                <td>Hóa</td>
+                <td>Hóa</td>
+                <td>Sinh</td>
+            </tr>
+            <tr>
+                <td>Thứ 5 (Chiều)</td>
+                <td>GDCD</td>
+                <td>GDCD</td>
+                <td>Tin</td>
+                <td>Tin</td>
+                <td>Thể dục</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="box">
+        <h2>🌼 Thơ Chúc Tết 🌼</h2>
+        <p>
+            Xuân về gió mát ngập sân hoa,<br>
+            Phúc lộc đầy nhà, Tết đến xa.<br>
+            Chúc cho năm mới nhiều may mắn,<br>
+            Học tốt – an vui – vững bước qua.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>📚 Thơ Tri Ân Thầy Cô 📚</h2>
+        <p>
+            Dòng phấn trắng viết ước mơ xanh,<br>
+            Thầy cô soi lối bước trưởng thành.<br>
+            Dẫu mai đi khắp muôn phương nẻo,<br>
+            Ơn nghĩa còn hoài mãi chẳng phai.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>💬 Ghi / Phản Hồi</h2>
+        <div class="feedback">
+            <input type="text" id="name" placeholder="Tên của bạn">
+            <textarea id="message" rows="4" placeholder="Nhập lời nhắn..."></textarea><br>
+            <button onclick="addComment()">Gửi</button>
+        </div>
+        <div id="comments"></div>
+    </div>
+
+    <footer>
+        💮 Chúc mọi người một mùa xuân an lành 💮
+    </footer>
+</div>
+
+<script>
+    /* HIỆU ỨNG GÕ CHỮ */
+    const text = "🌸 NGUYỄN THÀNH DANH 🌸";
+    let index = 0;
+    function typeText() {
+        if (index < text.length) {
+            document.getElementById("typingText").innerHTML += text.charAt(index);
+            index++;
+            setTimeout(typeText, 120);
+        }
+    }
+    typeText();
+
+    /* CHỮ XUÂN CHẠY */
+    const springLines = [
+        "🌸 Xuân an khang – Tết sum vầy 🌸",
+        "🎉 Chúc năm mới vạn sự như ý 🎉",
+        "🌼 Học tốt – Sống vui – Luôn cố gắng 🌼"
+    ];
+    let line = 0;
+    setInterval(() => {
+        document.getElementById("springText").innerHTML = springLines[line];
+        line = (line + 1) % springLines.length;
+    }, 2500);
+
+    /* PHẢN HỒI */
+    function addComment() {
+        let name = document.getElementById("name").value;
+        let message = document.getElementById("message").value;
+
+        if (name === "" || message === "") {
+            alert("Vui lòng nhập đầy đủ!");
+            return;
+        }
+
+        let c = document.createElement("div");
+        c.className = "comment";
+        c.innerHTML = "<b>" + name + ":</b><br>" + message;
+        document.getElementById("comments").appendChild(c);
+
+        document.getElementById("name").value = "";
+        document.getElementById("message").value = "";
+    }
+</script>
+
+</body>
+</html>
